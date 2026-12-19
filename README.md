@@ -1,83 +1,83 @@
-# 👋 Hi, I'm Hiwot Minda
+# Hiwot Minda
 
-### 🐍 Python Developer | 🤖 AI Engineer | 🏥 Health Informatics Professional
+### 🐍 Python Developer · 🤖 AI Engineer · 🏥 Health Informatics Professional
 
-I build technology-driven solutions at the intersection of software engineering, artificial intelligence, automation, and healthcare.
+*Engineering intelligent solutions where code, data, and healthcare meet.*
 
-My work focuses on developing intelligent applications, automating complex workflows, transforming data into actionable insights, and exploring innovative ways to improve healthcare systems through technology.
-
-I enjoy solving real-world problems through clean code, practical engineering, and data-driven approaches.
+I build technology-driven solutions through software engineering, artificial intelligence, workflow automation, and healthcare data systems.
 
 ---
 
-### 💻 Technical Expertise
+### ⚙️ TECHNOLOGY STACK
 
-**Programming & Software Development**
+**⌨️ Languages & Development**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 
-**AI, Data & Automation**
+**🧠 AI, Data & Automation**
 
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 
-**Databases & Tools**
+**🗄️ Databases & Developer Tools**
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
----
-
-### 🏥 Health Informatics & Digital Health
-
-My healthcare technology background includes working with:
-
-- Electronic Health Information Systems
-- DHIS2 and eCHIS
-- Healthcare Data Management and Analysis
-- ICD-11 and Clinical Classification
-- Health Information Systems and Interoperability
-
-I'm particularly interested in applying AI, data science, and software engineering to healthcare challenges.
-
-### 🤖 Areas of Focus
-
-- Python Development & Backend Engineering
-- Artificial Intelligence & Machine Learning
-- AI-powered Applications and Integrations
-- Workflow Automation and API Development
-- Healthcare Data Analytics
-- Digital Health Solutions
-
-### 🚀 Featured Projects
-
-Explore my repositories for projects involving:
-
-- AI-powered applications and automation systems.
-- Python-based data analysis and visualization.
-- Healthcare data management and analytics.
-- Full-stack web applications and API integrations.
-
-### 🤝 Let's Connect
-
-I'm open to meaningful collaborations, innovative projects, and opportunities in software engineering, AI, and digital health.
-
-💼 **LinkedIn:** https://www.linkedin.com/in/hiwot-minda-027388345
-
-🌐 **Portfolio:** https://www.upwork.com/freelancers/~01e80d8518641694f1?mp_source=share
-
-📧 **Email:** lifeherself1@gmail.com
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
 ---
 
-*Building intelligent solutions. Engineering meaningful impact.* 🚀
+### 🏥 HEALTH INFORMATICS
+
+`DHIS2` · `eCHIS` · `ICD-11` · `Clinical Data` · `Health Information Systems`
+
+Connecting healthcare data, information systems, and technology to support better health outcomes.
+
+---
+
+### 🚀 ENGINEERING PROJECTS
+
+| Project | Technologies |
+|---|---|
+| 🤖 AI Lead Capture & Automation | n8n · OpenAI · Webhooks |
+| 📊 Healthcare Data Analysis | Python · Pandas · NumPy |
+| 🏥 Healthcare Information Systems | DHIS2 · eCHIS |
+| 🌐 Full-Stack Applications | React · Node.js · APIs |
+
+---
+
+### 🔭 CURRENT FOCUS
+
+- Intelligent AI applications and agents
+- Machine learning and predictive analytics
+- Healthcare data science
+- Workflow automation and system integration
+- Digital health innovation
+
+---
+
+### 🌐 LET'S CONNECT
+
+💼 **LinkedIn:** [Hiwot Minda](https://www.linkedin.com/in/hiwot-minda-027388345)
+
+🌍 **Upwork:** [View my professional profile](https://www.upwork.com/freelancers/~01e80d8518641694f1)
+
+✉️ **Email:** [lifeherself1@gmail.com](mailto:lifeherself1@gmail.com)
+
+---
+
+<div align="center">
+
+**From data to decisions. From ideas to intelligent systems.**
+
+*Building technology that makes a difference.*
+
+</div>
