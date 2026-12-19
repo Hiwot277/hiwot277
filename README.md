@@ -1,6 +1,7 @@
 # Hiwot Minda
 
 ### 🐍 Python Developer · 🤖 AI Engineer · 🏥 Health Informatics Professional
+![Profile Views](https://komarev.com/ghpvc/?username=hiwot277&label=PROFILE+VIEWS&color=blueviolet&style=flat-square)
 
 *Engineering intelligent solutions where code, data, and healthcare meet.*
 
